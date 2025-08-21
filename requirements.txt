@@ -1,5 +1,5 @@
-gradio
 fastai==2.8.3
 torch==2.8.0
-
-
+torchvision==0.19.0
+fastdownload==0.0.7
+gradio==4.36.1
