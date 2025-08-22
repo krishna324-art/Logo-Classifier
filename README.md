@@ -14,8 +14,10 @@ license: apache-2.0
 A deep learning model that can identify sportswear brand logos such as Nike, Adidas, Puma, and Reebok.
 
 🚀 Trained with FastAI and deployed on Hugging Face Spaces using Gradio.
-Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference
 
+📌 Demo
+
+👉 Try it here: https://huggingface.co/spaces/kinsu2/logo-classifier
 🏷️ Logo Classifier
 
 A deep learning model that can identify sportswear brand logos such as Nike, Adidas, Puma, and Reebok.
