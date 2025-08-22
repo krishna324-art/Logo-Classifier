@@ -21,9 +21,11 @@ def classify_logo(img):
 # Create Gradio Interface
 demo = gr.Interface(
     fn=classify_logo,
-    inputs=gr.Image(type="pil"),
-    outputs=gr.Label()
+    inputs=gr.Image(type="pil", label="Upload a Logo"),
+    outputs=gr.Label(num_top_classes=3),
+    title="Logo Classifier",
+    description="Upload a logo image (Adidas, Nike, Puma, etc.) and the model will predict the brand."
 )
 
-demo.launch()
+demo.launch(server_name="0.0.0.0", server_port=7860)
 
