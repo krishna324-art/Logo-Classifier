@@ -11,7 +11,7 @@ from fastai.vision.all import *
 import gradio as gr
 
 # Load your trained model
-learn_inf = load_learner('logo_classifier(1).pkl')
+learn_inf = load_learner('logo_classifier.pkl')
 
 # Define prediction function
 def classify_logo(img):
